@@ -90,6 +90,7 @@ export interface TrailData {
 export interface TrailSummit {
   coordinates: [number, number];  // [lon, lat]
   elevation: number;  // 해발고도 (m)
+  name?: string;  // 정상 이름 (예: "상왕봉", "대청봉")
 }
 
 export interface TrailWaypoint {

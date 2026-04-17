@@ -12,94 +12,124 @@
     "distance_km": 10.33
   },
   {
+    "mountain_name": "가야산(충남)",
+    "mnt_code": "gpx_4",
+    "blackyak_id": 4,
+    "distance_km": 9.11
+  },
+  {
     "mountain_name": "가지산",
-    "mnt_code": 317100101,
+    "mnt_code": "gpx_5",
     "blackyak_id": 5,
-    "distance_km": 203.7
+    "distance_km": 6.93
   },
   {
     "mountain_name": "감악산(원주)",
-    "mnt_code": 421303001,
+    "mnt_code": "gpx_6",
     "blackyak_id": 6,
-    "distance_km": 27.01
+    "distance_km": 6.36
   },
   {
     "mountain_name": "감악산(파주)",
-    "mnt_code": 414800101,
+    "mnt_code": "gpx_7",
     "blackyak_id": 7,
-    "distance_km": 53.85
+    "distance_km": 7.02
+  },
+  {
+    "mountain_name": "계룡산",
+    "mnt_code": "gpx_8",
+    "blackyak_id": 8,
+    "distance_km": 9.4
   },
   {
     "mountain_name": "계방산",
-    "mnt_code": 427206801,
+    "mnt_code": "gpx_9",
     "blackyak_id": 9,
-    "distance_km": 16.82
+    "distance_km": 8.18
   },
   {
     "mountain_name": "관악산",
-    "mnt_code": 116200201,
+    "mnt_code": "gpx_10",
     "blackyak_id": 10,
-    "distance_km": 146.12
+    "distance_km": 7.88
   },
   {
     "mountain_name": "광덕산",
-    "mnt_code": 441300301,
+    "mnt_code": "gpx_11",
     "blackyak_id": 11,
-    "distance_km": 11.81
+    "distance_km": 8.77
   },
   {
     "mountain_name": "구병산(보은)",
-    "mnt_code": 437200401,
+    "mnt_code": "gpx_12",
     "blackyak_id": 12,
-    "distance_km": 64.5
+    "distance_km": 7.46
   },
   {
     "mountain_name": "구봉산(진안)",
-    "mnt_code": 457200201,
+    "mnt_code": "gpx_13",
     "blackyak_id": 13,
-    "distance_km": 34.29
+    "distance_km": 5.82
   },
   {
     "mountain_name": "금수산",
-    "mnt_code": 438002601,
+    "mnt_code": "gpx_14",
     "blackyak_id": 14,
-    "distance_km": 8.41
+    "distance_km": 4.79
   },
   {
     "mountain_name": "금오산(구미)",
-    "mnt_code": 471900101,
+    "mnt_code": "gpx_15",
     "blackyak_id": 15,
-    "distance_km": 102.79
+    "distance_km": 8.91
+  },
+  {
+    "mountain_name": "금정산",
+    "mnt_code": "gpx_16",
+    "blackyak_id": 16,
+    "distance_km": 5.79
   },
   {
     "mountain_name": "남산(경주)",
-    "mnt_code": 478200601,
+    "mnt_code": "gpx_17",
     "blackyak_id": 17,
-    "distance_km": 72.93
+    "distance_km": 10.05
+  },
+  {
+    "mountain_name": "내변산(부안)",
+    "mnt_code": "gpx_18",
+    "blackyak_id": 18,
+    "distance_km": 9.79
   },
   {
     "mountain_name": "내연산",
-    "mnt_code": 471100801,
+    "mnt_code": "gpx_19",
     "blackyak_id": 19,
-    "distance_km": 271.76
+    "distance_km": 11.0
+  },
+  {
+    "mountain_name": "내장산",
+    "mnt_code": "gpx_20",
+    "blackyak_id": 20,
+    "distance_km": 10.08
   },
   {
     "mountain_name": "달마산",
-    "mnt_code": 468200701,
+    "mnt_code": "gpx_21",
     "blackyak_id": 21,
-    "distance_km": 35.35
+    "distance_km": 2.61
   },
   {
     "mountain_name": "대둔산",
-    "mnt_code": 447103401,
+    "mnt_code": "gpx_22",
     "blackyak_id": 22,
-    "distance_km": 2.14
+    "distance_km": 5.15
   },
   {
     "mountain_name": "대야산",
-    "mnt_code": 472800901,
+    "mnt_code": "gpx_23",
     "blackyak_id": 23,
-    "distance_km": 14.42
+    "distance_km": 8.64
   },
   {
     "mountain_name": "덕룡산",

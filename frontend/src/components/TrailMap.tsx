@@ -147,7 +147,11 @@ export function TrailMap({ mountainName, blackyakId, certificationPoint }: Trail
                 setDataSource('national_park');
 
                 // 인증 장소 키워드로 코스 필터링
+                // "정상"만 있는 경우 summit.name으로 보강
                 const keywords = extractCertKeywords(certificationPoint);
+                if (npData.summit?.name && certificationPoint === '정상') {
+                  keywords.unshift(npData.summit.name);
+                }
                 const matchingIndices: number[] = [];
 
                 npData.features.forEach((feature, idx) => {
@@ -319,8 +323,11 @@ function NationalParkMap({
 }) {
   // 정상 정보
   const summit = data.summit;
-  // 인증 장소 키워드 추출
+  // 인증 장소 키워드 추출 ("정상"만 있으면 summit.name으로 보강)
   const certKeywords = extractCertKeywords(certificationPoint);
+  if (summit?.name && certificationPoint === '정상') {
+    certKeywords.unshift(summit.name);
+  }
 
   // 각 코스가 인증 장소를 포함하는지 확인
   const courseMatches = data.features.map(feature => {
